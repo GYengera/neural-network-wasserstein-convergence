@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+.mplconfig/
+
+# Generated experiment outputs (regenerate with run_mixture_study.py)
+experiments/convergence_rate/output/
+
+# Local thesis material (not part of this code release)
+chapters/
+ARCHITECTURE_SELECTION.md
+MODEL_IMPLEMENTATION_FIXES.md
+*.pdf
